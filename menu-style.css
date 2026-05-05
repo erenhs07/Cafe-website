@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* setting root font size*/
+html {
+    font-size: 16px;
+}
+
+/* ── header styling ── */
+header {
+    background-color: #1d3748;
+    height: 75px;
+    padding: 0 2.5em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#logo a {
+    font-family: "Arvo", serif;
+    text-transform: uppercase;
+    color: #e1e1d1;
+    text-decoration: none;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+}
+
+/* navigation  */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2em;
+}
+
+nav ul li a {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    color: #e1e1d1;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+nav ul li a:hover,
+nav ul li a:focus,
+nav ul li a.active {
+    text-decoration: underline;
+} */
+
+/* introduction */
+.intro {
+    background-color: #e8e5dc;
+    padding: 2.5em 2.5em 2.8em;
+} */
+
+.intro-inner {
+    max-width: 680px;
+}
+
+.intro-label {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    color: #988063;
+    margin-bottom: 0.8em;
+}
+
+.intro-text {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-size: 0.95rem;
+    color: #6b6050;
+    line-height: 1.65;
+    width: 100%;
+} */
+
+/* ── menu's ── */
+.menu-section {
+    background-color: #988063;
+    padding: 3em 2.5em;
+}
+
+.menu-inner {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.menu-item {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 1.8em 0;
+}
+
+.menu-item:first-child {
+    padding-top: 0.5em;
+}
+
+.menu-item:last-child {
+    padding-bottom: 0.5em;
+}
+
+.menu-item-title {
+    display: block;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #e1e1d1;
+    text-decoration: underline;
+    margin-bottom: 0.6em;
+}
+
+.menu-item:hover .menu-item-title {
+    color: #ffffff;
+}
+
+.menu-item-desc {
+    display: block;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: #e1e1d1;
+    opacity: 0.85;
+}
+
+.menu-divider {
+    border: none;
+    border-top: 1px solid #b89c7e;
+    margin: 0;
+}
+
+footer {
+    background-color: #e8e5dc;
+    padding: 2em 2.5em 2.5em;
+}
+
+.footer-heading {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    color: #1d3748;
+    font-size: 1rem;
+    margin-bottom: 0.5em;
+}
+
+footer p {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    color: #1d3748;
+    font-size: 0.95rem;
+    margin-top: 0.3em;
+    width: 100%;
+}
+
+/* ── Laptop 2560px ── */
+@media (min-width: 1800px) {
+    .intro-inner,
+    .menu-inner {
+        max-width: 900px;
+    }
+    .intro-text,
+    .menu-item-desc {
+        font-size: 1.05rem;
+    }
+    .menu-item-title {
+        font-size: 1.2rem;
+    }
+}
+
+/* ── iPad 10.9 (820px) ── */
+@media (max-width: 860px) {
+    header {
+        padding: 0 1.5em;
+    }
+    nav ul {
+        gap: 1.2em;
+    }
+}
+
+/* ── iPhone (max 430px) ── */
+@media (max-width: 430px) {
+    header {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1em 1.2em;
+        gap: 0.8em;
+    }
+    nav ul {
+        gap: 1em;
+    }
+    nav ul li a {
+        font-size: 0.85rem;
+    }
+    .intro {
+        padding: 1.8em 1.2em;
+    }
+    .menu-section {
+        padding: 2em 1.2em;
+    }
+    footer {
+        padding: 1.8em 1.2em;
+    }
+    .menu-item-title {
+        font-size: 1rem;
+    }
+}
